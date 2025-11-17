@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Medical Report Summarizer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Medical Report Summarizer</h1>
+      <input type="file" id="pdfFile" accept="application/pdf" />
+      <button id="summarizeBtn" disabled>Summarize</button>
+      <p id="status"></p>
+      <pre id="preview"></pre>
+      <div id="summary"></div>
+    </main>
+    <script src="/pdfjs/pdf.min.js"></script>
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
+
